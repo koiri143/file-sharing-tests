@@ -1,4 +1,5 @@
-﻿/**
+// Functions used to compare dates and check link expiration.
+/**
  * Checks if date1 is before date2.
  * @param {Date} date1
  * @param {Date} date2
@@ -42,3 +43,4 @@ export function differenceInDays(date1, date2) {
   const diff = date1.getTime() - date2.getTime();
   return diff / 1000 * 60 * 60 * 24;
 }
+

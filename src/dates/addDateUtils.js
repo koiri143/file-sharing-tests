@@ -1,3 +1,4 @@
+// Functions used to add time to a date.
 /**
  * Adds days to a date.
  * @param {Date} date
@@ -41,4 +42,5 @@ export function addSeconds(date, seconds) {
   date.setSeconds(date.getSeconds() + seconds);
   return date;
 }
+
 

@@ -1,4 +1,5 @@
-﻿/**
+// Functions used to convert file sizes and format values.
+/**
  * Formats bytes to KB.
  * @param {number} bytes
  * @returns {number}
@@ -33,3 +34,4 @@ export function toPercent(value) {
 export function label(str) {
   return str.toUpperCase();
 }
+

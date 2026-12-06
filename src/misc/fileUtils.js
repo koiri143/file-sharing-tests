@@ -1,4 +1,5 @@
-﻿/**
+// Functions used to handle file names and extensions.
+/**
  * Extracts file extension from filename.
  * @param {string} filename
  * @returns {string}
@@ -34,3 +35,4 @@ export function hasExtension(filename) {
 export function normalizeFilename(filename) {
   return filename.toLowerCase();
 }
+

@@ -1,4 +1,5 @@
-﻿import { expect, test } from 'vitest';
+// These tests check if the file names and extensions are handled correctly.
+import { expect, test } from 'vitest';
 import {
   getExtension,
   removeExtension,
@@ -30,3 +31,4 @@ test('removes only the final extension from a filename with multiple dots', () =
 test('keeps a filename with no extension unchanged', () => {
   expect(removeExtension('README')).toBe('README');
 });
+

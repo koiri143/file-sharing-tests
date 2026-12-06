@@ -1,4 +1,5 @@
-﻿import { expect, test } from "vitest";
+// These tests check the dates used for file link expiration.
+import { expect, test } from "vitest";
 import { addDays } from "../../src/dates/addDateUtils.js";
 import { isBefore, isAfter, isSameDay } from "../../src/dates/compareDateUtils.js";
 
@@ -17,3 +18,4 @@ test("recognizes a later date", () => {
 test("treats dates a week apart as different calendar days", () => {
   expect(isSameDay(new Date(2026, 0, 1), new Date(2026, 0, 8))).toBe(false);
 });
+
